@@ -1,4 +1,21 @@
-# [React App boilerplate](https://frontend-chat-ru.hexlet.app)
+<div align="center">
+
+<a href="https://hexlet.io/?utm_source=github&utm_medium=link&utm_campaign=js-react-hexlet-chat">
+    <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hexlet/brand-assets/master/images/svg/hexlet_wordmark_white_rus.svg">
+        <img src="https://raw.githubusercontent.com/Hexlet/brand-assets/master/images/svg/hexlet_wordmark_primary_rus.svg" alt="Хекслет" height="64">
+    </picture>
+</a>
+
+# Заготовка чата на React
+
+[![CI](https://github.com/hexlet-components/js-react-hexlet-chat/actions/workflows/nodeci.yml/badge.svg)](https://github.com/hexlet-components/js-react-hexlet-chat/actions/workflows/nodeci.yml)
+
+</div>
+
+Проект создаёт и поддерживает команда [Хекслета](https://hexlet.io/?utm_source=github&utm_medium=link&utm_campaign=js-react-hexlet-chat), образовательного проекта.
+
+[Демо чата](https://frontend-chat-ru.hexlet.app)
 
 It's an example of a customized react-project with a backend-server. You can copy it to start developing chat project.
 
@@ -27,7 +44,3 @@ make develop
 ```
 
 Open <http://localhost:5002>. The API server listens on port 5001; Vite proxies API requests and Socket.IO connections to it.
-
-[![Hexlet Ltd. logo](https://raw.githubusercontent.com/Hexlet/assets/master/images/hexlet_logo128.png)](https://hexlet.io/?utm_source=github&utm_medium=link&utm_campaign=react-application)
-
-This repository is created and maintained by the team and the community of Hexlet, an educational project. [Read more about Hexlet](https://hexlet.io/?utm_source=github&utm_medium=link&utm_campaign=react-application).
