@@ -15,7 +15,7 @@
 
 Проект создаёт и поддерживает команда [Хекслета](https://hexlet.io/?utm_source=github&utm_medium=link&utm_campaign=js-react-hexlet-chat), образовательного проекта.
 
-[Демо чата](https://frontend-chat-ru.hexlet.app)
+[Скриншоты чата](https://frontend-chat-ru.hexlet.app)
 
 It's an example of a customized react-project with a backend-server. You can copy it to start developing chat project.
 
